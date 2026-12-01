@@ -2337,6 +2337,16 @@ namespace Sigesoft.Node.WinClient.UI.Reports
 
             Autorizacion_Realizacion_Ex_Lumina.CreateAutorizacion_Realizacion_Ex_Lumina(pathFile, datosP, MedicalCenter, filiationData);
         }
+        private void GenerateInforme_Radiologico_Lumina(string pathFile)
+        {
+            var datosP = _pacientBL.DevolverDatosPaciente(_serviceId);
+            var MedicalCenter = _serviceBL.GetInfoMedicalCenter();
+            var filiationData = _pacientBL.GetPacientReportEPS(_serviceId);
+            var serviceComponents = _serviceBL.GetServiceComponentsReport_New(_serviceId);
+            var datosGrabo = _serviceBL.DevolverDatosUsuarioGraboComponente(Constants.INFORME_RADIOLOGICO_ID, _serviceId);
+
+            Informe_Radiologico_Lumina.CreateInforme_Radiologico(pathFile, datosP, MedicalCenter, filiationData, serviceComponents, datosGrabo);
+        }
         private void GenerateExamen_Dermatologico_Ocupacional(string pathFile)
         {
             var _DataService = _serviceBL.GetInformacion_3img(_serviceId);//_serviceBL.GetInformacion_OtrosExamenes(_serviceId);//
@@ -6311,6 +6321,10 @@ namespace Sigesoft.Node.WinClient.UI.Reports
                     break;
                 case Constants.AUTORIZACION_REALIZACION_EXAMEN_MEDICO_LIBERACION_INFORMACION:
                     GenerateAutorizacion_Realizacion_Ex_Lumina(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + Constants.AUTORIZACION_REALIZACION_EXAMEN_MEDICO_LIBERACION_INFORMACION)));
+                    _filesNameToMerge.Add(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + componentId)));
+                    break;
+                case Constants.INFORME_RADIOLOGICO_ID:
+                    GenerateInforme_Radiologico_Lumina(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + Constants.INFORME_RADIOLOGICO_ID)));
                     _filesNameToMerge.Add(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + componentId)));
                     break;
                 case Constants.AUTORIZACION_LIBERACION_SAN_MARTIN:

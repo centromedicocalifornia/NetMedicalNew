@@ -85,7 +85,6 @@ D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Node\WinClient\BLL\bin\D
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.csprojResolveAssemblyReference.cache
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.dll
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.pdb
-D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.csprojResolveAssemblyReference.cache
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\bin\Debug\libs\Antlr3.Runtime.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\bin\Debug\libs\Controls.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\bin\Debug\libs\Dapper.dll
@@ -114,3 +113,4 @@ D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\bin\D
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\bin\Debug\Sigesoft.Node.WinClient.DAL.MSSQL.pdb
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.pdb
+D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Node\WinClient\BLL\obj\Debug\Sigesoft.Node.WinClient.BLL.csprojResolveAssemblyReference.cache

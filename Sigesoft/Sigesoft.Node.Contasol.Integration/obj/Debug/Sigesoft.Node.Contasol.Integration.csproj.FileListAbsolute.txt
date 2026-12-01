@@ -160,7 +160,6 @@ D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Sigesoft.Node.Contasol.I
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.dll.licenses
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.dll
 D:\DEV_DBO_SIST\CMC\SIGESOFT_CMC\NetMedicalCal\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.pdb
-D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.csprojResolveAssemblyReference.cache
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.frmAddRecipe.resources
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.frmConfirmarDespacho.resources
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.frmLineaSelector.resources
@@ -214,3 +213,4 @@ D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.I
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\bin\Debug\Sigesoft.Server.WebClientAdmin.BE.pdb
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.pdb
+D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Node.Contasol.Integration\obj\Debug\Sigesoft.Node.Contasol.Integration.csprojResolveAssemblyReference.cache

@@ -99,6 +99,8 @@ D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\bin\Debug\N
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\bin\Debug\Antlr3.Runtime.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\bin\Debug\Sigesoft.Common.pdb
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\bin\Debug\Sigesoft.Node.WinClient.BE.pdb
-D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.Api.csprojResolveAssemblyReference.cache
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.Api.dll
 D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.Api.pdb
+D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.Api.csproj.AssemblyReference.cache
+D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.Api.csproj.CoreCompileInputs.cache
+D:\DEV_DBO_SIST\CMC\NetMedicalOk\NetMedicalNew\Sigesoft\Sigesoft.Api\obj\Debug\Sigesoft.5475B1B1.Up2Date

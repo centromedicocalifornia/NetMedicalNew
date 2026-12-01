@@ -698,7 +698,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>gcf/rQy9GZG0gcutscfIrl5GncY=</dsig:DigestValue>
+        <dsig:DigestValue>dxvDjNZeNaqrsYXCrnYf5xdELz0=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -1034,19 +1034,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>G59usBsWlEEFuWGBnaT+E1YpELs=</dsig:DigestValue>
+        <dsig:DigestValue>zq62D4Ccp73OL0XoG/yunImWnG4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Common.dll" size="13511168">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Common.dll" size="11205120">
       <assemblyIdentity name="Sigesoft.Common" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>/nIpqaiM/Y1ApbmKXRLpybG6Fz4=</dsig:DigestValue>
+        <dsig:DigestValue>nn5fw+rZtEPYSJxCzrB3kmlgpH0=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -1058,31 +1058,31 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>hgVOZqNdNTPRVFO50uhH8eJNWtE=</dsig:DigestValue>
+        <dsig:DigestValue>zoHl9qaL1LTzxKY4dLbrXq0Urg4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.BE.dll" size="3104768">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.BE.dll" size="2894848">
       <assemblyIdentity name="Sigesoft.Node.WinClient.BE" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>uPxGGv0youwn9M/IhLVafVysgfI=</dsig:DigestValue>
+        <dsig:DigestValue>1bbw2XUoELONUVVTd9fHsSy/GfM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.BLL.dll" size="19913216">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.BLL.dll" size="19922944">
       <assemblyIdentity name="Sigesoft.Node.WinClient.BLL" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>RBWYW3E1/lJhlJsGTB/wSO9sZfY=</dsig:DigestValue>
+        <dsig:DigestValue>22QLxja3upl27loIWxQ1ZG2MbZk=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -1094,31 +1094,31 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>NDdOdnfrZ4KVjcAb7hk0Kp8LNr8=</dsig:DigestValue>
+        <dsig:DigestValue>0doXi6dFL6baKu5n3AFoExqFOFQ=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.UI.exe" size="194962432">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Node.WinClient.UI.exe" size="194962944">
       <assemblyIdentity name="Sigesoft.Node.WinClient.UI" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>85HF5kECCs6fmA4SCFgt6fcaK54=</dsig:DigestValue>
+        <dsig:DigestValue>yXVlgabLWqRCI2IzLi60BIgyjvg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Server.WebClientAdmin.BE.dll" size="755712">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Sigesoft.Server.WebClientAdmin.BE.dll" size="688128">
       <assemblyIdentity name="Sigesoft.Server.WebClientAdmin.BE" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>7eOA5415+JASydzGOqDsmwFkZu8=</dsig:DigestValue>
+        <dsig:DigestValue>Fuz9tWl+g1Ar1MX2+iFtr8j3JCU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -1491,31 +1491,31 @@
       <dsig:DigestValue>3mlbiGFUfFV+LHGnlod+RF/lX+o=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Sigesoft.Common.pdb" size="14003712">
+  <file name="Sigesoft.Common.pdb" size="10604032">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>fo9vb+sau8q/k9IOptDZEVetV0c=</dsig:DigestValue>
+      <dsig:DigestValue>REMRcadxbhY5e0kDG9LH2rWgx0c=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Sigesoft.Node.WinClient.BE.pdb" size="1369600">
+  <file name="Sigesoft.Node.WinClient.BE.pdb" size="8996352">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>WiNKAQIMh6DgvvB2AOBGe/QqlIw=</dsig:DigestValue>
+      <dsig:DigestValue>OSZew5gpIDVshxm8SMAeTimTCHY=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Sigesoft.Node.WinClient.BLL.pdb" size="8693248">
+  <file name="Sigesoft.Node.WinClient.BLL.pdb" size="8697344">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>pZpr0QkTHsGxjFl1UWD4Pl1EFHs=</dsig:DigestValue>
+      <dsig:DigestValue>DVxuKjnblaRE1BvP/lRuHdriXHE=</dsig:DigestValue>
     </hash>
   </file>
   <file name="Sigesoft.Node.WinClient.DAL.MSSQL.pdb" size="8009216">
@@ -1524,7 +1524,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>HmOQVlsxIKU/2OKM6r9Zw60KpU0=</dsig:DigestValue>
+      <dsig:DigestValue>cIP9S+OXD1vidubdYtnY+xGthm4=</dsig:DigestValue>
     </hash>
   </file>
   <file name="Sigesoft.Node.WinClient.UI.exe.config" size="14654">
@@ -1536,13 +1536,13 @@
       <dsig:DigestValue>wFSoQw8uxEuCFnoITGxHKty0M+g=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Sigesoft.Node.WinClient.UI.pdb" size="22519296">
+  <file name="Sigesoft.Node.WinClient.UI.pdb" size="22828544">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>dhrgcBa4fboS2rK1o7YDgCXGq0k=</dsig:DigestValue>
+      <dsig:DigestValue>nl+74nJxS51IQ1PpxD6ZDgyYtgk=</dsig:DigestValue>
     </hash>
   </file>
 </asmv1:assembly>

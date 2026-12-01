@@ -2227,6 +2227,10 @@ namespace Sigesoft.Node.WinClient.UI.Reports
                         GenerateAutorizacion_Realizacion_Ex_Lumina(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + Constants.AUTORIZACION_REALIZACION_EXAMEN_MEDICO_LIBERACION_INFORMACION)));
                         _filesNameToMerge.Add(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + componentId)));
                         break;
+                    case Constants.INFORME_RADIOLOGICO_ID:
+                        GenerateInforme_Radiologico_Lumina(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + Constants.INFORME_RADIOLOGICO_ID)));
+                        _filesNameToMerge.Add(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + componentId)));
+                        break;
                     case Constants.CONSENTIMIENTO_INFORMADO_PARA_AUTORIZAR_EMO:
                         GeneConsentimientoInformadoParaAurotizarEMO(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + Constants.CONSENTIMIENTO_INFORMADO_PARA_AUTORIZAR_EMO)));
                         _filesNameToMerge.Add(string.Format("{0}.pdf", Path.Combine(_ruta, _serviceId + "-" + componentId)));
@@ -4417,6 +4421,16 @@ namespace Sigesoft.Node.WinClient.UI.Reports
             var filiationData = _pacientBL.GetPacientReportEPS(_serviceId);
 
             Autorizacion_Realizacion_Ex_Lumina.CreateAutorizacion_Realizacion_Ex_Lumina(pathFile, datosP, MedicalCenter, filiationData);
+        }
+        private void GenerateInforme_Radiologico_Lumina(string pathFile)
+        {
+            var datosP = _pacientBL.DevolverDatosPaciente(_serviceId);
+            var MedicalCenter = _serviceBL.GetInfoMedicalCenter();
+            var filiationData = _pacientBL.GetPacientReportEPS(_serviceId);
+            var serviceComponents = _serviceBL.GetServiceComponentsReport_New(_serviceId);
+            var datosGrabo = _serviceBL.DevolverDatosUsuarioGraboComponente(Constants.INFORME_RADIOLOGICO_ID, _serviceId);
+
+            Informe_Radiologico_Lumina.CreateInforme_Radiologico(pathFile, datosP, MedicalCenter, filiationData, serviceComponents, datosGrabo);
         }
         private void GeneConsentimientoInformadoParaAurotizarEMO(string pathFile)
         {

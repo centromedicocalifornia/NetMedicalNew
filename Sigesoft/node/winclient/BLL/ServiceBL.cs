@@ -37512,6 +37512,35 @@ namespace Sigesoft.Node.WinClient.BLL
 
         }
 
+        public UsuarioGrabo DevolverDatosUsuarioGraboComponente(string componentId, string pstrserviceId)
+        {
+            SigesoftEntitiesModel dbContext = new SigesoftEntitiesModel();
+            var objEntity = (from E in dbContext.servicecomponent
+
+                             join me in dbContext.systemuser on E.i_ApprovedUpdateUserId equals me.i_SystemUserId into me_join
+                             from me in me_join.DefaultIfEmpty()
+
+                             join pme in dbContext.professional on me.v_PersonId equals pme.v_PersonId into pme_join
+                             from pme in pme_join.DefaultIfEmpty()
+
+                             join B in dbContext.person on pme.v_PersonId equals B.v_PersonId
+
+                             where E.v_ServiceId == pstrserviceId && E.v_ComponentId == componentId
+                             select new UsuarioGrabo
+                             {
+                                 Firma = pme.b_SignatureImage,
+                                 Nombre = B.v_FirstLastName + " " + B.v_SecondLastName + " " + B.v_FirstName,
+                                 CMP = pme.v_ProfessionalCode,
+                                 ApPaterno = B.v_FirstLastName,
+                                 ApMaterno = B.v_SecondLastName,
+                                 Nombres = B.v_FirstName,
+                                 Dni = B.v_DocNumber,
+                                 Huella = B.b_FingerPrintImage
+                             }).FirstOrDefault();
+
+            return objEntity;
+        }
+
         public UsuarioGrabo GetFirmaMedicos(int medicoID)
         {
             //ARNOLD STORE
